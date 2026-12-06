@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.freefireoverlay' // Tên package phải trùng với thư mục java của bạn
+    namespace 'com.syvytpk.freefireoverlay' // <-- QUAN TRỌNG: Tên này phải trùng với package trong AndroidManifest.xml
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.freefireoverlay" // Phải trùng với namespace ở trên
+        applicationId "com.syvytpk.freefireoverlay" // <-- Phải trùng với namespace ở trên
         minSdk 21
         targetSdk 34
         versionCode 1
@@ -28,6 +28,7 @@ android {
 }
 
 dependencies {
-    // Thêm các thư viện nếu cần, ví dụ:
-    // implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
 }
